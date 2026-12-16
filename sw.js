@@ -1,4 +1,4 @@
-const CACHE = 'zen-gym-v54';
+const CACHE = 'zen-gym-v55';
 const FILES = ['./', './index.html', './icon.png', './icon-180.png', './manifest.json'];
 
 self.addEventListener('install', e => {
